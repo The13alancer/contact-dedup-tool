@@ -1,0 +1,17 @@
+name,email,phone,company
+Jon Smith,jsmith@acmeco.com,555-123-4567,Acme Co
+Jonathan Smith,jsmith@acmeco.com,(555) 123-4567,
+Maria Garcia,mgarcia@brightpath.org,555-234-5678,BrightPath
+Dr. Robert Johnson,rjohnson@globex.com,555-345-6789,Globex Inc
+Robert Johnson Jr.,rjohnson@globex.com,(555) 345-6789,Globex Inc
+R. Johnson,rjohnson@globex.com,555.345.6789,
+Pat Lee,patlee@brightpath.org,555-987-6543,BrightPath
+Patrick Leeman,patl@brightpath.org,555-987-6543,BrightPath
+David Chen,dchen@initech.com,555-456-7890,Initech
+John Smith,john.smith@acmeco.com,555-111-2222,Acme Co
+John Smith,jsmith99@othercorp.com,555-999-8888,OtherCorp
+Alice Johnson,ajohnson@initech.com,555-222-3333,Initech
+Aaron Johnson,ajohnson2@initech.com,555-333-4444,Initech
+Sarah Kim,skim@brightpath.org,,BrightPath
+S. Kim,skim@brightpath.org,555-777-6666,BrightPath
+Nina Patel,npatel@globex.com,555-888-9999,Globex Inc
